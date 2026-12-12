@@ -1,7 +1,7 @@
 {
   "latitude": 34.4,
   "longitude": 132.4375,
-  "generationtime_ms": 0.8528232574462891,
+  "generationtime_ms": 0.19228458404541016,
   "utc_offset_seconds": 32400,
   "timezone": "Asia/Tokyo",
   "timezone_abbreviation": "GMT+9",
@@ -13,10 +13,10 @@
     "weather_code": "wmo code"
   },
   "current": {
-    "time": "2026-12-12T13:15",
+    "time": "2026-12-12T14:15",
     "interval": 900,
-    "temperature_2m": 14.9,
-    "weather_code": 1
+    "temperature_2m": 15.5,
+    "weather_code": 0
   },
   "hourly_units": {
     "time": "iso8601",
@@ -62,21 +62,21 @@
       8.3,
       8.2,
       8.3,
-      9.5,
+      9.6,
       11.1,
-      12.6,
-      13.6,
-      14.7,
-      15.4,
-      15,
-      14.1,
-      12.6,
-      11.1,
-      9.9,
+      12.4,
+      13.5,
+      14.5,
+      15.5,
+      15.1,
+      14.2,
+      12.7,
+      11.2,
+      10,
       9.2,
       8.7,
       8.3,
-      8
+      7.9
     ],
     "precipitation_probability": [
       0,
@@ -140,7 +140,7 @@
       1,
       1,
       1,
-      0,
+      1,
       1,
       1,
       1,
@@ -166,7 +166,7 @@
       "2026-12-12"
     ],
     "temperature_2m_max": [
-      15.4
+      15.6
     ]
   }
 }
