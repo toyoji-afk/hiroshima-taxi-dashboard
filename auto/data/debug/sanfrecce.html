@@ -20,7 +20,7 @@
 </script>
 <!-- End Google Tag Manager -->
 
-    <meta charset="utf-8"/>    <script>document.getElementsByTagName('html')[0].classList.remove('no-js');</script>
+    <meta charset="utf-8">    <script>document.getElementsByTagName('html')[0].classList.remove('no-js');</script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="format-detection" content="telephone=no">
     <title>試合日程 / 結果 | サンフレッチェ広島 オフィシャルサイト</title>
@@ -671,6 +671,14 @@
     </div>
 
     <script>
+        // 履歴で戻った・進んだときに、ブラウザが復元したプルダウンの値を、表示中の条件（サーバーが選んだ初期値）に戻す（SANFRECCE_OFC-814）
+        window.addEventListener('pageshow', () => {
+            const form = document.querySelector('.custom-select')?.closest('form');
+            if (form) {
+                form.reset();
+            }
+        });
+
         document.addEventListener('DOMContentLoaded', () => {
             const selects = document.querySelectorAll('.custom-select');
 
