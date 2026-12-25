@@ -1,7 +1,7 @@
 {
   "latitude": 34.4,
   "longitude": 132.4375,
-  "generationtime_ms": 0.10502338409423828,
+  "generationtime_ms": 0.1087188720703125,
   "utc_offset_seconds": 32400,
   "timezone": "Asia/Tokyo",
   "timezone_abbreviation": "GMT+9",
@@ -13,10 +13,10 @@
     "weather_code": "wmo code"
   },
   "current": {
-    "time": "2026-12-25T14:15",
+    "time": "2026-12-25T15:15",
     "interval": 900,
-    "temperature_2m": 10.6,
-    "weather_code": 2
+    "temperature_2m": 11,
+    "weather_code": 3
   },
   "hourly_units": {
     "time": "iso8601",
